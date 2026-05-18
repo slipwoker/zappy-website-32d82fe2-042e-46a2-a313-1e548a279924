@@ -1,0 +1,81 @@
+# א.א מזגנים — Generative Engine Optimization Map
+
+> A business specializing in air conditioning installation services. The brand appears to be service-oriented, focused on providing professional HVAC installation solutions to clients.
+
+---
+
+## Pages
+
+### בית
+https://example.com
+א.א מזגנים מתמחה בהתקנת מזגנים מקצועית לבתים ועסקים. פתרונות מיזוג אוויר מתקדמים, שירות אמין ומהיר. צרו קשר עוד היום וקבלו הצעת מחיר!
+
+### שירותים
+https://example.com/services
+גלו את מגוון שירותי התקנת המזגנים שלנו: מזגני מיני-ספליט, מערכות ללא תעלות ועוד. טכנאים מוסמכים עם ניסיון עשיר שמבטיחים עבודה מושלמת בכל פרויקט.
+
+### אודות
+https://example.com/about
+א.א מזגנים נוסדה מתוך תשוקה למצוינות בתחום מיזוג האוויר. הכירו את הצוות המקצועי שלנו, הערכים שמנחים אותנו והניסיון שהפך אותנו לשם דבר בהתקנת מזגנים.
+
+### צור קשר
+https://example.com/contact
+רוצים להתקין מזגן חדש? צרו קשר עם צוות א.א מזגנים עכשיו וקבלו הצעת מחיר מותאמת אישית. זמינים לכל שאלה, ייעוץ מקצועי ותיאום הגעה מהירה לביתכם.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://example.com/contact
+- Endpoint: https://example.com/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text, required)
+  - `phone` (tel, required)
+  - `email` (email, required)
+  - `message` (textarea, required)
+  - `privacy_consent` (checkbox, required)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About א.א מזגנים
+A business specializing in air conditioning installation services. The brand appears to be service-oriented, focused on providing professional HVAC installation solutions to clients.
+
+## Services/Products
+- התקנת מזגנים
+
+## Target Audience
+- רוכשי דירות חדשים
+- יזמי נדל"ן
+- משפצים בתים
+
+## Industry
+HVAC / Air Conditioning Installation
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
